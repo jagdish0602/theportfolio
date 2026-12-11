@@ -490,7 +490,7 @@
       }
 
       .hero-bg-word {
-        top: 28%;
+        top: 35%;
         font-size: clamp(84px, 24vw, 180px)
       }
 
@@ -1792,5 +1792,59 @@
   }
   to {
     transform: translateY(-0.1em);
+  }
+}
+
+/* ---------- Global Responsive Polish (Mobile, Tablet, Desktop) ---------- */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@media (max-width: 1024px) {
+  .team .grid {
+    grid-template-columns: minmax(220px, 300px) 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 780px) {
+  nav {
+    padding: 16px var(--pad);
+  }
+
+  nav .talk {
+    padding: 7px 16px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 78px var(--pad) 28px;
+  }
+
+  .hero-top {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .team .grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .team-sig .sig-img {
+    margin-inline: auto;
+  }
+
+  .team-sig p {
+    margin-inline: auto;
+  }
+
+  .contact .grid,
+  footer {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 }
